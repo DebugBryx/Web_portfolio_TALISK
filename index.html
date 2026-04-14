@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bryan Talisik — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <section id="header">
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="image/IMG_20241010_103510.png" alt="Logo" class="logo">
+      </div>
+      <ul class="nav-links" id="sidemenu">
+        <i class="fas fa-times close-icon" onclick="closemenu()"></i>
+        <li><a href="#header">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <i class="fas fa-bars menu-icon" onclick="openmenu()"></i>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-tag">Available for Freelance</div>
+      <h1 class="hero-title">
+        Hi, I'm<br>
+        <span class="highlight">Bryan Talisik</span>
+      </h1>
+      <p class="hero-sub">
+        Web Developer · UI/UX Designer · Digital Creator<br>
+        from <em>Bonifacio, Misamis Occidental</em>
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="image/IMG_20241010_120820.jpg" alt="Bryan Talisik">
+          <div class="img-accent"></div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-label">Who I Am</p>
+          <h2 class="section-title">About Me</h2>
+          <p class="about-bio">
+            Hi! I'm <strong>Bryan M. Talisik</strong>, a 22-year-old from Purok 3, Pisaan, Bonifacio, Misamis Occidental —
+            the eldest of three sons of Mr. and Mrs. Rio Talisik. I enjoy simple joys and creative passions.
+            My favorite color is red and I love exploring different kinds of food. In my free time I watch anime,
+            play musical instruments, and write songs. I'm passionate about creativity and technology — editing posters,
+            designing t-shirt layouts and logos, and building websites. I'm also actively involved in serving at the
+            church, which helps me grow spiritually and stay connected with my community.
+          </p>
+
+          <div class="tab-titles">
+            <button class="tab-link active-link" onclick="opentab('skills', event)">Skills</button>
+            <button class="tab-link" onclick="opentab('experience', event)">Experience</button>
+            <button class="tab-link" onclick="opentab('education', event)">Education</button>
+          </div>
+
+          <div class="tab-contents active-tab" id="skills">
+            <ul class="tab-list">
+              <li><span>UI/UX Design</span>Web & App interface design</li>
+              <li><span>Web Development</span>Creating functional websites</li>
+              <li><span>Digital Design Tools</span>Editing and design work</li>
+              <li><span>T-Shirt Design</span>Layout design of garments</li>
+              <li><span>Logo Design</span>Brand identity creation</li>
+              <li><span>Poster Editing</span>Visually appealing posters</li>
+              <li><span>Musician / Songwriter</span>Multiple instruments & original songs</li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="experience">
+            <ul class="tab-list">
+              <li><span>2024</span>Learning UI design principles for digital experiences</li>
+              <li><span>2024</span>Building functional and visually appealing web pages</li>
+              <li><span>2021</span>Started creating logos & t-shirt designs</li>
+              <li><span>2020</span>Serving at church ceremonies — discipline & commitment</li>
+              <li><span>2019</span>Started writing original songs</li>
+              <li><span>2016–2020</span>Member of the Music Majors in SPA</li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="education">
+            <ul class="tab-list">
+              <li><span>College</span>TCGC — BSCS</li>
+              <li><span>Senior High School</span>Northwestern Mindanao State College of Science and Technology</li>
+              <li><span>Junior High School</span>Bonifacio National High School</li>
+              <li><span>Elementary</span>Bonifacio Central School</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section id="portfolio">
+    <div class="container">
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">My Work</h2>
+
+      <div class="work-list">
+        <div class="work">
+          <img src="image/work-1.jpg" alt="Accounting Software">
+          <div class="layer">
+            <h3>Accounting Software Promotion</h3>
+            <p>A clean and responsive design highlighting key features.</p>
+          </div>
+        </div>
+        <div class="work">
+          <img src="image/work-2.jpg" alt="Mobile Marketplace">
+          <div class="layer">
+            <h3>Mobile Marketplace App</h3>
+            <p>Designed for easy navigation and smooth filtering.</p>
+          </div>
+        </div>
+        <div class="work">
+          <img src="image/work-3.png" alt="TOLKER Chat App">
+          <div class="layer">
+            <h3>TOLKER: Chat App</h3>
+            <p>Modern chat interface with real-time messaging.</p>
+          </div>
+        </div>
+        <div class="work">
+          <img src="image/work-4.jpg" alt="SVF Altar Server Logo">
+          <div class="layer">
+            <h3>SVF Altar Server Logo</h3>
+            <p>Symbolizing unity, service, and devotion.</p>
+          </div>
+        </div>
+        <div class="work hidden-work">
+          <img src="image/work-5.jfif" alt="SVFPYC Logo">
+          <div class="layer"><h3>SVFPYC Logo</h3></div>
+          <p>A round logo for St. Vincent Ferrer Parish Youth Choir Bonifacio 2021. 
+            It features a photo of the parish church inside the circle, overlaid with 
+            a large black and red treble clef and a stylized red dove. The choir name curves around the border.</p>
+        </div>
+        <div class="work hidden-work">
+          <img src="image/work-6.jpg" alt="Altar Server T-Shirt">
+          <div class="layer"><h3>Altar Server T-Shirt</h3></div>
+          <p>Front and back view of a beige t-shirt. The front displays the full circular St. Vincent Ferrer Parish Youth Choir logo. 
+            The back has a small image of St. Vincent Ferrer at the top and a large golden-orange flame design running down the side.</p>
+        </div>
+        <div class="work hidden-work">
+          <img src="image/work-7.jpg" alt="SVFPYC T-Shirt">
+          <div class="layer"><h3>SVFPYC T-Shirt</h3></div>
+          <p>Front and back view of a white t-shirt with a religious theme. The front shows the Latin phrase "AD MAJOREM DEI GLORIAM" above two altar servers holding processional crosses. 
+            The back features a small circular emblem, the text "Bonifacio, Misamis Occidental", and "Totus Tuus" at the bottom.</p>
+        </div>
+        <div class="work hidden-work">
+          <img src="image/work-8.jpg" alt="SK Bonifacio Jersey">
+          <div class="layer"><h3>SK Bonifacio Jersey</h3></div>
+          <p>Front and back view of a sleek basketball jersey in black, pink, and white gradient with flame-like patterns.</p>
+        </div>
+        <div class="work hidden-work">
+          <img src="image/work-9.jpg" alt="Atay BH System">
+          <div class="layer"><h3>Atay BH System</h3></div>
+          <p>A tenant dashboard for a boarding house system showing billing status, 
+            payments, and account overview with options to pay rent or request maintenance.</p>
+        </div>
+        <div class="work hidden-work">
+          <img src="image/work-10.jpg" alt="Task Management System">
+          <div class="layer"><h3>Task Management System</h3></div>
+          <p>An admin task management panel displaying a list of 
+            tasks with details like assigned users, due dates, status, and options to edit or delete tasks.</p>
+        </div>
+        <div class="work hidden-work">
+          <img src="image/work-11.png" alt="Tangub Shopeasy MobileApp">
+          <div class="layer"><h3>Tangub Shopeasy MobileApp</h3></div>
+          <p>A mobile app welcome screen for “Shopeasy” featuring a shopping cart logo, 
+            tagline for local commerce, and a button to get started or log in.</p>
+        </div>
+        <div class="work hidden-work">
+          <img src="image/work-12.png" alt="Tangub Shopeasy Website">
+          <div class="layer"><h3>Tangub Shopeasy Website</h3></div>
+          <p>Tangub City Shopeasy user login page. It shows a clean, green-themed website interface with the platform’s logo and navigation menu at the top. 
+            The central login form includes fields for Email and Password, a green “Login” button, and options to Sign up or go Back.</p>
+        </div>
+         <div class="work hidden-work">
+          <img src="image/work-13.png" alt="Poster">
+          <div class="layer"><h3>Poster</h3></div>
+          <p>A professional research poster titled “TANGUB CITY SHOPEASY – An Online Mobile Commerce App for Local Products and Services.” It presents a complete study overview, including Background, Objectives, Design (with app screenshots), Methodology (Agile), Results, and Conclusion. 
+            The poster features the project logo, researcher names, and a QR code at the bottom.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-btn">
+        <a href="portfolio.html" class="btn-primary">See All Works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CURRICULUM VITAE ========== -->
+  <section id="cv">
+    <div class="container">
+      <p class="section-label">My Background</p>
+      <h2 class="section-title">Curriculum Vitae</h2>
+
+      <div class="cv-wrapper">
+
+        <!-- CV Header -->
+        <div class="cv-header">
+          <h1>BRYAN M. TALISIK</h1>
+          <div class="cv-contact-row">
+            <span><i class="fas fa-map-marker-alt"></i> Purok 3, Bonifacio, Misamis Occidental</span>
+            <span><i class="fas fa-envelope"></i> talisikbryan92@gmail.com</span>
+            <span><i class="fas fa-phone"></i> 09516547515</span>
+          </div>
+        </div>
+
+        <!-- CV Body -->
+        <div class="cv-body">
+
+          <!-- Education -->
+          <div class="cv-section">
+            <div class="cv-section-title">Education Background</div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">Tangub City Global College (TCGC)</span>
+                <span class="cv-entry-date">2025 – Present</span>
+              </div>
+              <div class="cv-entry-sub">Bachelor of Science in Computer Science</div>
+              <div class="cv-entry-location">Maloro, Tangub City, Misamis Occidental</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">Northwestern Mindanao State College of Science and Technology</span>
+                <span class="cv-entry-date">2020 – 2022</span>
+              </div>
+              <div class="cv-entry-sub">Senior High School</div>
+              <div class="cv-entry-location">Labuyo, Tangub City, Misamis Occidental</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">Bonifacio National High School</span>
+                <span class="cv-entry-date">2016 – 2020</span>
+              </div>
+              <div class="cv-entry-sub">Junior High School</div>
+              <div class="cv-entry-location">Liloan, Bonifacio, Misamis Occidental</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">Bonifacio Central School De Fernan</span>
+                <span class="cv-entry-date">2010 – 2016</span>
+              </div>
+              <div class="cv-entry-sub">Primary</div>
+              <div class="cv-entry-location">Bonifacio, Misamis Occidental</div>
+            </div>
+          </div>
+
+          <!-- Seminars & Trainings -->
+          <div class="cv-section">
+            <div class="cv-section-title">Seminars and Trainings</div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">The Rise of Artificial Intelligence: A Disruptive Innovation</span>
+                <span class="cv-entry-date">May 3, 2023</span>
+              </div>
+              <div class="cv-entry-location">Activity Hall, Gov. Alfonso D. Tan College, Maloro, Tangub City</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">Reverse Pitching: Local Challenges, Digital Solutions</span>
+                <span class="cv-entry-date">September 4, 2025</span>
+              </div>
+              <div class="cv-entry-location">Activity Hall, Tangub City Global College, Maloro, Tangub City</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">AI Integration: Harnessing Apps, Games, and Data Analytics for Rising Innovators</span>
+                <span class="cv-entry-date">October 6, 2025</span>
+              </div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">Regional Startup Enablers for Ecosystem Development (ReSEED) × iDeya Roadshow</span>
+                <span class="cv-entry-date">May 21, 2025</span>
+              </div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">The OJT Advantage: How Smart CS Students Build Careers Before Graduation</span>
+                <span class="cv-entry-date">December 13, 2025</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Organization -->
+          <div class="cv-section">
+            <div class="cv-section-title">Organization Affiliation</div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-header">
+                <span class="cv-entry-title">Junior Programmer Enthusiast Group</span>
+                <span class="cv-entry-date">2022 – 2025</span>
+              </div>
+              <div class="cv-entry-sub">Member</div>
+              <div class="cv-entry-location">Tangub City Global College</div>
+            </div>
+          </div>
+
+        </div><!-- /.cv-body -->
+      </div><!-- /.cv-wrapper -->
+
+      <!-- Download button -->
+      <div class="cv-download-btn">
+        <a href="image/RESUME.docx" download class="btn-primary">
+          <i class="fas fa-download" style="margin-right:8px;"></i> Download CV
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="section-label">Let's Talk</p>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> talisikbryan92@gmail.com</p>
+            <p><i class="fas fa-phone"></i> 09516547515</p>
+          </div>
+          <div class="social-icons">
+            <a href="https://web.facebook.com/bryan.talisik.9" target="_blank" aria-label="Facebook">
+              <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.tiktok.com/@bryantalisik?lang=en" target="_blank" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://www.instagram.com/bryanikzzz/" target="_blank" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+          <a href="image/RESUME.docx" download class="btn-primary" style="margin-top: 30px; display: inline-flex;">
+            Download CV
+          </a>
+        </div>
+
+        <div class="contact-right">
+          <form name="submit-to-google-sheet" id="contactForm">
+            <div class="form-group">
+              <input type="text" name="Name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" name="Email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+              <textarea name="Message" rows="5" placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">Send Message</button>
+            <p id="formStatus" style="display:none; margin-top:12px;"></p>
+          </form>
+          <span id="msg"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>© 2024 Bryan Talisik. Made with <i class="fa fa-heart"></i></p>
+    </div>
+  </section>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script>
+    function opentab(tabname, event) {
+      document.querySelectorAll('.tab-link').forEach(el => el.classList.remove('active-link'));
+      document.querySelectorAll('.tab-contents').forEach(el => el.classList.remove('active-tab'));
+      event.currentTarget.classList.add('active-link');
+      document.getElementById(tabname).classList.add('active-tab');
+    }
+
+    const sidemenu = document.getElementById('sidemenu');
+
+    function openmenu() {
+      sidemenu.style.right = '0';
+    }
+
+    function closemenu() {
+      sidemenu.style.right = '-250px';
+    }
+
+    document.querySelectorAll('.nav-links li a').forEach(link => {
+      link.addEventListener('click', closemenu);
+    });
+
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 100) {
+          current = sec.getAttribute('id');
+        }
+      });
+      document.querySelectorAll('.nav-links li a').forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) {
+          a.classList.add('active');
+        }
+      });
+    });
+
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwJZfy2wi3YxA4roroiEY0Pttkua5VDEoBT0P_Wk-QrrvNuXBM8Q4l1Ch3DfaKIezzQgA/exec';
+    const form = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      formStatus.style.display = 'none';
+      fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+        .then(() => {
+          formStatus.style.display = 'block';
+          formStatus.textContent = '✓ Message sent successfully!';
+          formStatus.style.color = '#ff004f';
+          form.reset();
+          setTimeout(() => formStatus.style.display = 'none', 5000);
+        })
+        .catch(err => {
+          formStatus.style.display = 'block';
+          formStatus.textContent = 'Error: ' + err.message;
+          formStatus.style.color = '#ff4040';
+        });
+    });
+  </script>
+
+</body>
+</html>

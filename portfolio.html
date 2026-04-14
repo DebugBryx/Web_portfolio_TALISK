@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Works</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* --- Basic Layout --- */
+    body {
+      font-family: Arial, sans-serif;
+  background: #000 !important;   /* <-- black background */
+  margin: 0;
+  padding: 0;
+    }
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 0;
+    }
+    .sub-title {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: hsl(0, 23%, 94%);
+    }
+
+    /* --- Work Grid --- */
+    .work-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .work {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .work img {
+      width: 100%;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .work:hover img {
+      transform: scale(1.1);
+    }
+    .layer {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      padding: 15px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .work:hover .layer {
+      opacity: 1;
+    }
+
+    /* --- See More Button --- */
+    #seeMoreBtn {
+      display: block;
+      margin: 30px auto;
+      padding: 10px 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      background-color: #333;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+    #seeMoreBtn:hover {
+      background-color: #555;
+    }
+
+    /* --- Back Button --- */
+    .back-btn {
+  text-align: center !important;
+  margin-top: 20px;
+  width: 100%;
+  background: transparent !important;
+  padding: 0 !important;
+}
+.back-btn a {
+  text-decoration: none;
+  background: #ff0066 !important;   /* <-- pink background */
+  color: #fff !important;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none !important;
+  outline: none !important;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+.back-btn a:hover {
+  background: #cc0052 !important;   /* <-- darker pink on hover */
+}
+  </style>
+</head>
+<body>
+
+<div id="portfolio">
+  <div class="container">
+    <h1 class="sub-title">All My Works</h1>
+
+    <div class="work-list">
+      <!-- Work Items -->
+      <div class="work"><img src="image/work-1.jpg"><div class="layer"><h3>Accounting Software Promotion</h3><p>A clean and responsive design highlighting key features.</p></div></div>
+      <div class="work"><img src="image/work-2.jpg"><div class="layer"><h3>Mobile Marketplace App</h3><p>Designed for easy navigation and smooth filtering.</p></div></div>
+      <div class="work"><img src="image/work-3.png"><div class="layer"><h3>TOLKER: Chat App</h3><p>Modern chat interface with real-time messaging.</p></div></div>
+      <div class="work"><img src="image/work-4.jpg"><div class="layer"><h3>SVF Altar Server Logo</h3><p>Symbolizing unity, service, and devotion.</p></div></div>
+      <div class="work"><img src="image/work-5.jfif"><div class="layer"><h3>SVFPYC Logo</h3><p>A round logo for St. Vincent Ferrer Parish Youth Choir Bonifacio 2021. 
+            It features a photo of the parish church inside the circle, overlaid with 
+            a large black and red treble clef and a stylized red dove. The choir name curves around the border.</p></div></div>
+      <div class="work"><img src="image/work-6.jpg"><div class="layer"><h3>Altar Server T-Shirt</h3><p>Front and back view of a beige t-shirt. The front displays the full circular St. Vincent Ferrer Parish Youth Choir logo. 
+            The back has a small image of St. Vincent Ferrer at the top and a large golden-orange flame design running down the side.</p></div></div>
+      <div class="work"><img src="image/work-7.jpg"><div class="layer"><h3>SVFPYC T-Shirt</h3><p>Front and back view of a white t-shirt with a religious theme. The front shows the Latin phrase "AD MAJOREM DEI GLORIAM" above two altar servers holding processional crosses. 
+            The back features a small circular emblem, the text "Bonifacio, Misamis Occidental", and "Totus Tuus" at the bottom.</p></div></div>
+      <div class="work"><img src="image/work-8.jpg"><div class="layer"><h3>SK Bonifacio Jersey</h3><p>Front and back view of a sleek basketball jersey in black, pink, and white gradient with flame-like patterns.</p></div></div>
+      <div class="work"><img src="image/work-9.jpg"><div class="layer"><h3>Atay BH System</h3><p>A tenant dashboard for a boarding house system showing billing status, 
+            payments, and account overview with options to pay rent or request maintenance.</p></div></div>
+      <div class="work"><img src="image/work-10.jpg"><div class="layer"><h3>Task Management System</h3><p>An admin task management panel displaying a list of 
+            tasks with details like assigned users, due dates, status, and options to edit or delete tasks.</p></div></div>
+      <div class="work"><img src="image/work-11.png"><div class="layer"><h3>Tangub Shopeasy MobileApp</h3><p>A mobile app welcome screen for “Shopeasy” featuring a shopping cart logo, 
+            tagline for local commerce, and a button to get started or log in.</p></div></div>
+      <div class="work"><img src="image/work-12.png"><div class="layer"><h3>Tangub Shopeasy Website</h3><p>Tangub City Shopeasy user login page. It shows a clean, green-themed website interface with the platform’s logo and navigation menu at the top. 
+            The central login form includes fields for Email and Password, a green “Login” button, and options to Sign up or go Back.</p></div></div>
+      <div class="work"><img src="image/work-13.png"><div class="layer"><h3>Poster</h3><p>A professional research poster titled “TANGUB CITY SHOPEASY – An Online Mobile Commerce App for Local Products and Services.” 
+        It presents a complete study overview, including Background, Objectives, Design (with app screenshots), Methodology (Agile), Results, and Conclusion. 
+    </p></div></div>
+    </div>
+
+    <!-- See More Button -->
+    <button id="seeMoreBtn">See More</button>
+
+    <!-- Back Button -->
+    <div class="back-btn">
+      <a href="index.html" class="btn back">← Back to Home</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // JavaScript for "See More"
+  const btn = document.getElementById("seeMoreBtn");
+  const works = document.querySelectorAll(".work");
+
+  // Hide items after the first 4
+  works.forEach((work, index) => {
+    if(index > 3) work.style.display = "none";
+  });
+
+  btn.addEventListener("click", () => {
+    works.forEach(work => work.style.display = "block");
+    btn.style.display = "none"; // hide button after click
+  });
+</script>
+
+</body>
+</html>
